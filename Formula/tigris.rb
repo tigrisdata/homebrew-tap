@@ -10,27 +10,27 @@ class Tigris < Formula
   desc "Command line interface for Tigris object storage"
   homepage "https://www.tigrisdata.com"
   license "MIT"
-  version "3.20.0"
+  version "3.20.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata/cli%403.20.0/tigris-darwin-arm64.tar.gz"
-      sha256 "0157d0caac4427c9bd70954cfb13da0c98ce62fbce7462b3e81e9b83c5cc401f"
+      url "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata/cli%403.20.1/tigris-darwin-arm64.tar.gz"
+      sha256 "6261f6e1d21448d84418416ea3bcdd5e8471fcda7ca19c095c7508b01567e636"
     end
     on_intel do
-      url "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata/cli%403.20.0/tigris-darwin-x64.tar.gz"
-      sha256 "701f4996acf9edd0f082543322c68fae1973c483c612272e73d0868d54d3c6a6"
+      url "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata/cli%403.20.1/tigris-darwin-x64.tar.gz"
+      sha256 "be886962663824291111d5461890fcfbaed8c7cb7dce5584667bfedfc89c0319"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata/cli%403.20.0/tigris-linux-arm64.tar.gz"
-      sha256 "f7d9e822319e7431c4505e11bafdb9644c5eb44741b682e7c886e86ec8bed545"
+      url "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata/cli%403.20.1/tigris-linux-arm64.tar.gz"
+      sha256 "e555b9e48459f258276457b6a834b054c798bceae4c9beaf09185fb52b4a8bf2"
     end
     on_intel do
-      url "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata/cli%403.20.0/tigris-linux-x64.tar.gz"
-      sha256 "cbaae8c67c5038476246996b4f7c6c8ee1bcb4e7576ce74d27a9f490180938d9"
+      url "https://github.com/tigrisdata/storage/releases/download/%40tigrisdata/cli%403.20.1/tigris-linux-x64.tar.gz"
+      sha256 "d8b1a1c3bd54f3af898fd871cbe6da419d23cd864c369e9100aa2e9bed79133d"
     end
   end
 
